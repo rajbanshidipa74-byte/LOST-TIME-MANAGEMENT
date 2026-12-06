@@ -78,3 +78,13 @@ The proposed database tables include:
 
 ### 7. Conclusion
 The proposed database design provides a structured way to manage the information required by the Lost Time system. The final database implementation may be adjusted according to the selected backend and database technology.
+
+### 8. Entity Relationship Diagram (ERD)
+
+The ER diagram illustrates the database entities and their relationships.
+
+The system contains five main entities: User, Activity, Task, Goal, and Notification.
+
+A single user can have multiple activities, tasks, goals, and notifications. Each of these records is associated with a user through the `user_id` foreign key.
+
+The diagram represents one-to-many (1:N) relationships between the User entity and the other four entities.
